@@ -1,0 +1,24 @@
+{
+  "name": "@trimurya/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/server.js",
+    "start": "node --env-file=.env src/server.js",
+    "seed:superadmin": "node --env-file=.env scripts/seed-superadmin.js",
+    "seed:staff": "node --env-file=.env scripts/seed-staff.js"
+  },
+  "dependencies": {
+    "bcryptjs": "latest",
+    "cookie-parser": "latest",
+    "cors": "latest",
+    "express": "latest",
+    "express-rate-limit": "latest",
+    "helmet": "latest",
+    "jose": "latest",
+    "mongodb": "latest",
+    "ondc-crypto-sdk-nodejs": "^2.1.1",
+    "zod": "latest"
+  }
+}
